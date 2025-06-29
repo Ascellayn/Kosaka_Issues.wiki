@@ -1,3 +1,6 @@
-Welcome to the TSN_Kosaka-Issues wiki!
+# This wiki page is really incomplete
+The barebones informations should be there but things are of course subject to change.
 
-## Come back later i'm not done writing the wiki >:(
+<br>
+
+## [Click here for instructions on how to get Kosaka](https://github.com/Ascellayn/TSN_Kosaka-Issues/wiki/Getting-Kosaka)
