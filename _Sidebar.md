@@ -1,0 +1,1 @@
+# [Get Kosaka](https://github.com/Ascellayn/TSN_Kosaka-Issues/wiki/Getting-Kosaka)
