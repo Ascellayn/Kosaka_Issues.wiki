@@ -1,4 +1,4 @@
-# This wiki page is really incomplete
+# This wiki is really incomplete
 The barebones informations should be there but things are of course subject to change.
 
 <br>
