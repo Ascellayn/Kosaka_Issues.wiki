@@ -1,6 +1,17 @@
-### [Home Page](https://github.com/Ascellayn/TSN_Kosaka-Issues/wiki)
-# [Get Kosaka](https://github.com/Ascellayn/TSN_Kosaka-Issues/wiki/Getting-Kosaka)
-<br>
+##### [🏠 Home Page](https://github.com/Ascellayn/TSN_Kosaka-Issues/wiki)
+## [📨 Get Kosaka](https://github.com/Ascellayn/TSN_Kosaka-Issues/wiki/Getting-Kosaka)
 
-## Kosaka's Functions
-### [Channel Mods](https://github.com/Ascellayn/TSN_Kosaka-Issues/wiki/Channel-Mods)
+#### 🌲 Kosaka's Functions & Commands
+##### - [About](https://github.com/Ascellayn/TSN_Kosaka-Issues/wiki/About)
+##### - [Archiver](https://github.com/Ascellayn/TSN_Kosaka-Issues/wiki/Archiver)
+##### - [Broadcast](https://github.com/Ascellayn/TSN_Kosaka-Issues/wiki/Broadcast)
+##### - [Changelog](https://github.com/Ascellayn/TSN_Kosaka-Issues/wiki/Changelog)
+##### - [Channel_Mods](https://github.com/Ascellayn/TSN_Kosaka-Issues/wiki/Channel_Mods)
+##### - [Charm](https://github.com/Ascellayn/TSN_Kosaka-Issues/wiki/Charm)
+##### - [Fun](https://github.com/Ascellayn/TSN_Kosaka-Issues/wiki/Fun)
+##### - [Help](https://github.com/Ascellayn/TSN_Kosaka-Issues/wiki/Help)
+##### - [Modules](https://github.com/Ascellayn/TSN_Kosaka-Issues/wiki/Modules)
+##### - [Permissions](https://github.com/Ascellayn/TSN_Kosaka-Issues/wiki/Permissions)
+##### - [Settings](https://github.com/Ascellayn/TSN_Kosaka-Issues/wiki/Settings)
+##### - [Synchronize](https://github.com/Ascellayn/TSN_Kosaka-Issues/wiki/Synchronize)
+##### - [Utility](https://github.com/Ascellayn/TSN_Kosaka-Issues/wiki/Utility)
