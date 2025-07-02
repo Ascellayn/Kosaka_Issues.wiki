@@ -15,7 +15,7 @@ __Compatible Websites__:
 ###### Allowed Places: ✔️ Guilds | ✖️ Kosaka DMs | ✔️ Private Channels
 
 
-### PixivID from Attachments
+### Pixiv from Attachments' Names
 This is a Message Menu command that will look for Pixiv IDs in the file names of the selected message, if any is found, the Pixiv Artworks Handler is triggered and sends the fixed Pixiv Embed for the Artwork IDs found in the attachments' names.
 ###### (`@User`) This command is exclusively called from the Message Menu:
 ###### Allowed Installs: ✔️ Guild Bot | ✔️ User Application
