@@ -1,13 +1,24 @@
-(Power)
-- `Hardware` (UN-SELECTABLE) | The Sirio Network Administrator, access to commands tied to Kosaka's Development.
-- `Kernel` | Absolute Administrative Powers, targeted at Server Owners.
-- `Root` | Administrative Powers, targeted at Moderators.
-- `Privileged` | Additional safe commands, targeted at VIPs.
-- `User` | Basic Command access.
+# Description
+This mono-module handles the manipulation or viewing of user's permission levels. Kosaka has an entirely separate permission system for security reasons and to permit more stealthy administrative moves.
+###### 🌲 Core Modules
+<br>
 
-`/permissions set (User) (Power)` - [Kernel] Changes the permission of (User) to (Power)  
--# Hardware-Level Users or Kosaka cannot be modified.
+# Commands & More Details
+All commands in this module follow the following authorization table:
+###### Allowed Installs: ✔️ Guild Bot | ✖️ User Application
+###### Allowed Places: ✔️ Guilds | ✖️ Kosaka DMs | ✖️ Private Channels
 
-`/permissions info (User)` - [All] Returns the Power Level of a specified (User).
+**(Power)**:
+##### - `Hardware` *(Un-selectable)* | The Sirio Network Administrator, access to commands tied to Kosaka's Development.
+##### - `Server Owner` *(Un-selectable)* | Absolute administrative powers, targeted at... the server's owners. (wow)
+###### - `Kernel` | Near-Absolute administrative powers, targeted at trusted Administrators.
+###### - `Root` | Regular administrative powers, targeted at Moderators.
+###### - `Privileged` | Additional safe commands, targeted at VIPs.
+###### - `User` | Basic Command access.
 
-`/permissions privilege_escalation` - [Server Owner] Grants the Server Owner Kernel-Level permissions.
+### `@Kernel` `/permissions set (User) (Power)` — Changes the permission of `(User)` to `(Power)`.
+*__Notice__: Hardware-Level Users or Kosaka cannot be modified.*
+
+### `@Privileged` `/permissions info (User)` — Returns the Power Level of a specified `(User)`.
+
+### `@Server Owner` `/permissions privilege_escalation` — Grants the Server Owner Kernel-Level permissions.

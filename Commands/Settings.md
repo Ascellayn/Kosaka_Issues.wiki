@@ -1,5 +1,15 @@
+# Description
+This set of modules lets you manipulate and view the server-specific or your user-specific preferences.
+###### 🌲 Core Modules → Settings
+<br>
+
+# Commands & More Details
 ## Guild
-`/settings_guild dump` - [Kernel] Uploads the JSON File containing the Server's Configuration file.  
+All commands in this module follow the following authorization table:
+###### Allowed Installs: ✔️ Guild Bot | ✖️ User Application
+###### Allowed Places: ✔️ Guilds | ✖️ Kosaka DMs | ✖️ Private Channels
+
+### `@Root` `/settings_guild dump` — Uploads the JSON File containing the Server's Configuration file.
 Here are the default values and description for each JSON Key and values:
 ```JSON
 {
@@ -17,5 +27,5 @@ Here are the default values and description for each JSON Key and values:
 **Note that JSON files cannot contain comments, as such the comments (text that begin with "#") should not be included in the uploaded JSON file**  
 The JSON file thus needs to be edited externally using a text editor such as Visual Studio Code, GNU/Nano, Notepad++, etc.
 
-`/settings_guild load (File)` - [Kernel] Upload a JSON File containing the Server's Configuration file to be applied to the Server.  
+#### `@Kernel` `/settings_guild load (File)` — Upload a JSON File containing the Server's Configuration file to be applied to the Server.  
 See the information about `/settings_guild dump` for more information. Also don't try to be funny. Kosaka will get really mad if you fuck with the JSON file with malicious intent.

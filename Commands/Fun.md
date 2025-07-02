@@ -1,26 +1,34 @@
+# Description
+This set of functions aims to add functions that are silly and thus shouldn't be taken seriously. They are here to make Kosaka a more fun and less boring bot to use.
+###### 🌲 Extended Modules → Fun
+<br>
+
+# Commands & More Details
 ## Coin
-`/coin` - [All] Flips a coin and returns either Heads or Tails.  
--# This command can be called anywhere.
+### `@User` `/coin` — Flips a coin and returns either Heads or Tails.  
+###### Allowed Installs: ✔️ Guild Bot | ✔️ User Application
+###### Allowed Places: ✔️ Guilds | ✔️ Kosaka DMs | ✔️ Private Channels
 
 ## Echo
-`/echo (Message) (Reply) (Silent) (Attachment) (Spoiler)` - [Hardware] Make Kosaka say anything you want.  
-- `Message` | String representing which message Kosaka should send.
-- `Reply` (Optional) | String representing the Message ID of which message Kosaka should reply to.
-- `Silent` (Optional, default False) | Boolean indicating if the message should ping or not.
-- `Attachment` (Optional) | Attachment that Kosaka should upload.
-- `Spoiler` (Optional, default False) | Boolean indicating if the Attachment is a spoiler.
-- `Delete After` (Optional, default None) | Boolean indicating if the Attachment is a spoiler.
+### `@Hardware` `/echo (Message) (Reply: str = Message ID) (Silent: bool = False) (Attachment) (Spoiler: bool = False) (Delete After: int = None)` — Make Kosaka say anything you want.
+###### Allowed Installs: ✔️ Guild Bot | ✖️ User Application
+###### Allowed Places: ✔️ Guilds | ✖️ Kosaka DMs | ✖️ Private Channels
 
 ## Random Message
-`/random_message (Disable Limit) (Allow Attachments Only)` - [All] Display a completely random message from the currently active channel.  
-This command automatically uses cached results for an upward of 24 hours.  
--# Notice: This command is EXCRUCIATINGLY SLOW! Disabling the 4K Messages Limit will make the problem even worse!  
-**You can disable the Cache if you have Privacy Concerns using `/settings_guild`**  
-__Quirk__: This command randomly picks a message based off the following:
+### `@User` `/random_message (Disable Limit) (Allow Attachments Only)` — Display a completely random message from the currently active channel.
+###### Allowed Installs: ✔️ Guild Bot | ✖️ User Application
+###### Allowed Places: ✔️ Guilds | ✖️ Kosaka DMs | ✖️ Private Channels
+
+*This command automatically uses cached results for an upward of 24 hours.*
+###### Notice: This command is EXCRUCIATINGLY SLOW! Disabling the 4K Messages Limit will make the problem even worse!
+**You can disable the Cache if you have Privacy Concerns using `/settings_guild`**, see [Guild Settings](https://github.com/Ascellayn/TSN_Kosaka-Issues/wiki/Settings#Guild) for more information.  
+
+__How it works__: This command randomly picks a message based off the following:
 - Does the message contain an attachment? (Unless Allow Attachements Only is False)
 - Does the message contain a bad/silly word?
 
 ## Roll
-`/roll (Min: int = 0) (Max: int = 100)` - [All] Randomly returns a number in-between (Min) and (Max) in a Terraria-styled message.  
-__Notice__: This command warns the roll was rigged if a custom value for (Min) or (Max) was specified.
--# This command can be called anywhere.
+### `@User` `/roll (Min: int = 0) (Max: int = 100)` — Randomly returns a number in-between (Min) and (Max) in a Terraria-styled message.
+###### Allowed Installs: ✔️ Guild Bot | ✔️ User Application
+###### Allowed Places: ✔️ Guilds | ✔️ Kosaka DMs | ✔️ Private Channels
+*__Notice__: This command warns the roll was rigged if a custom value for (Min) or (Max) was specified.*
