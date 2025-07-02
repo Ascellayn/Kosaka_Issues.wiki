@@ -22,4 +22,4 @@ This is a Message Menu command that will look for Pixiv IDs in the file names of
 ###### Allowed Places: ✔️ Guilds | ✖️ Kosaka DMs | ✔️ Private Channels
 
 ## First Message
-### `^User` `/first_message` — Sends a message link to the first message in the channel.
+### `@User` `/first_message` — Sends a message link to the first message in the channel.
