@@ -43,6 +43,7 @@ __The following Events are recorded__:
 - New / Edited / Deleted Message
 - New / Leaving / Banned / Updated Members
 - Reactions (History not recorded)
+- Followed Channels System Messages
 Message Archives are stored under `Data/Archive/Messages/[Guild_ID]/[Channel_ID].cjson` while User Archives at `Data/Archive/Users/[User_ID].cjson` as a 7z Compressed JSON file.  
 **You can disable the Archiver if you have Privacy Concerns using `/settings_guild`**  
 *However please note this will not stop Kosaka from archiving the profiles of server members as they are required for certain functions.*
