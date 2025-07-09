@@ -1,11 +1,12 @@
 # Description
-This set of modules adds aims to add Quality of Life features to Kosaka.
+This set of modules adds aims to add Quality of Life features to Kosaka. 
 ###### 🌲 Extended Modules → Utility
 <br>
 
 # Commands & More Details
 ## Embed Fixer
 This sub-module is in charge of automatically replacing the Embeds or providing additional information for certains sites.  
+Kosaka will automatically detect links of websites such as **Twitter / Pixiv** and either **replace them** with Kosaka's way of fixing Embeds or **add additional information**. It also detects the links of websites that aim to have the same goal: ***Kosaka's embeds are simply superior and provide more context***, especially in the case of Twitter.  
 __Compatible Websites__:
 - Twitter
 - Pixiv

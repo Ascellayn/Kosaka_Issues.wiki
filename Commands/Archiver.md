@@ -1,5 +1,6 @@
 # Description
-This set of modules are what constitutes Kosaka's extremely powerful archival system (alias in less fancy terms, its Message Logger).
+This set of modules are what constitutes Kosaka's extremely powerful archival system (alias in less fancy terms, its Message Logger).  
+**It is by default enabled and is an opt-out feature if you are worried about privacy.**
 ###### 🌲 Extended Modules → Archiver
 <br>
 

@@ -6,4 +6,4 @@ The Sirio Network Administrator reserved module in which a TSN Admin can refresh
 # Commands & More Details
 ### `@Hardware` `/synchronize` — Re-synchronises all Slash Commands.
 ###### Allowed Installs: ✔️ Guild Bot | ✔️ User Application
-###### Allowed Places: ✖️ Guilds | ✖️ Kosaka DMs | ✖️ Private Channels
+###### Allowed Places: ✖️ Guilds | ✔️ Kosaka DMs | ✖️ Private Channels
