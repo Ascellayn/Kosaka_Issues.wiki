@@ -1,5 +1,6 @@
 ##### [🏠 Home Page](https://github.com/Ascellayn/TSN_Kosaka-Issues/wiki)
 ## [📨 Get Kosaka](https://github.com/Ascellayn/TSN_Kosaka-Issues/wiki/Getting-Kosaka)
+## [❓ FAQ](https://github.com/Ascellayn/TSN_Kosaka-Issues/wiki/FAQ)
 
 #### 🌲 Kosaka's Functions & Commands
 ##### - [About](https://github.com/Ascellayn/TSN_Kosaka-Issues/wiki/About)
