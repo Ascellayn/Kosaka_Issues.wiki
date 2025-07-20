@@ -1,5 +1,6 @@
 Here is a collection of questions that either I've been asked frequently or I believe people would be asking for.
 
+<br>
 
 # Why is Kosaka not open-source?
 ## Kosaka is (or aiming to be) a **commercial product**
@@ -15,3 +16,10 @@ Otherwise I did set up a [donation goal on Ko-Fi](https://ko-fi.com/ascellayn) *
 **As for the premium features...** ***Maybe.***  
 It's no secret that it doesn't cost me anything to host Kosaka 24/7 but like I established earlier, well I have to live right? These students debts ain't gonna pay themselves! Let's be real, spending time programming Kosaka is fun and all but I could just get a regular, infinitely higher paying job for a single month instead.  
 I have thus thought about giving Kosaka a premium tier, something where you just have to spend 1€ on Ko-Fi **ONCE** and then you are **forever** a premium user. I haven't implemented it yet and I'm really unsure if this is a good idea due to well, obviously it being a red flag since Kosaka is still very much a "freshly taken out of the oven" bot. Hence the maybe.
+
+<br>
+
+# How often does Kosaka updates?
+I'm aiming for a biweekly update schedule, although certain updates (notably v2.4.0) may take significantly longer due to the amount of testing I have to do. The Sirio Network discord server is incredibly dead and truly makes bug testing on a larger scale a true pain in the butt, and I really don't want to push broken code to everyone else.
+
+<br>
