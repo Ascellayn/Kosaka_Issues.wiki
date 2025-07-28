@@ -10,7 +10,7 @@
 ##### - [Charm](https://github.com/Ascellayn/Kosaka_Issues/wiki/Charm)
 ##### - [Fun](https://github.com/Ascellayn/Kosaka_Issues/wiki/Fun)
 ##### - [Help](https://github.com/Ascellayn/Kosaka_Issues/wiki/Help)
-##### - [Moderation Tools](https://github.com/Ascellayn/Kosaka_Issues/wiki/Moderation-Tools)
+##### - [Moderation Tools](https://github.com/Ascellayn/Kosaka_Issues/wiki/Moderation_Tools)
 ##### - [Modules](https://github.com/Ascellayn/Kosaka_Issues/wiki/Modules)
 ##### - [Music](https://github.com/Ascellayn/Kosaka_Issues/wiki/Music)
 ##### - [Permissions](https://github.com/Ascellayn/Kosaka_Issues/wiki/Permissions)
