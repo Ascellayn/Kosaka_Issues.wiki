@@ -16,9 +16,19 @@ All commands in this module follow the following authorization table:
 Here are the default values and description for each JSON Key and values:
 ```JSON
 {
+	# General Settings
+	"Kosaka": {
+		"Allow_UnknownContext_Errors": false # [Bool] Should we display "Unknown Context" error messages? Set to True if you wish to help report these types of bugs.
+	},
+
 	# Archiver Related Settings
 	"Archiver": {
 		"Allow_Archiving": true # [Bool] Should the Archiver be allowed to Archive any events inside the server? Set to "false" for privacy reasons.
+	},
+
+	# Embed Fixer Related Settings
+	"Embed_Fixer": {
+		"Allow_NSFW": false # [Bool] Should certain Embeds present NSFW images or lock them behind the "Additional Context" Button?
 	},
 
 	# Random Message Related Settings
