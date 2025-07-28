@@ -1,6 +1,7 @@
 # Description
 This mono-module displays basic information about Kosaka.  
 ###### 🌲 Core Modules → Non-Essential
+
 <br>
 
 # Commands & More Details
