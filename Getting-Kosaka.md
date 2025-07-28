@@ -13,7 +13,7 @@ By default, ***Kosaka does not grant any permissions to anyone***, you must run 
 ### PRIVACY WARNING:
 By default, **Kosaka will log EVERY SINGLE MESSAGE by default including the profile history of server members**, naturally this poses a severe privacy concern as the Event Archives are saved locally on the Sirio Network's servers.  
 [You may wish to disable those by editing the configuration file of your server](https://github.com/Ascellayn/Kosaka_Issues/wiki/Guild-Settings) **however this will not stop Kosaka from automatically saving the profile history of server members** as that is currently required for Kosaka's functions.  
-It is heavily recommended to run `/archive nuke` to delete every messages that Kosaka might have saved on the Sirio Network's servers.
+It is heavily recommended to run `/archiver nuke` to delete every messages that Kosaka might have saved on the Sirio Network's servers.
 
 <br>
 
