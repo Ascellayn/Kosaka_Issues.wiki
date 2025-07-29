@@ -12,7 +12,7 @@ Wish to help make Kosaka more visible on Bot websites by voting? Well here's a f
 - [Discords.com](https://discords.com/bots/bot/1386347044649570324) *Currently in Review, not currently available*
 - [Discord Bot List](https://discordbotlist.com/bots/kosaka-stable)
 - [Disforge](https://disforge.com/bot) *Currently in Review, not currently available*
-- [Top.gg](https://top.gg/bot/1386347044649570324) *Currently in Review, not currently available*
+- [Top.gg](https://top.gg/bot/1386347044649570324)
 - [Discordbots.gg](https://discordbots.gg/) *Currently in Review, not currently available*
 
 ###### Notice: Voting does not at this time currently do anything beneficial for you.
