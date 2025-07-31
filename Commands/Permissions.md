@@ -15,7 +15,7 @@ All commands in this module follow the following authorization table:
 **[Power]**:
 ##### - `Hardware` *(Un-selectable)* | The Sirio Network Administrator, access to commands tied to Kosaka's Development.
 ##### - `Server Owner` *(Un-selectable)* | Special administrative powers, targeted at... the server's owners. (wow)
-*__Quirk__: The Server Owner permission is entirely separate and does not act like a renamed Kernel-Level permission level. Running commands that require higher privileges as the server owner while not having said Kernel-Level permission level will result in an insufficient permissions error. This is intended.*
+*__Quirk__: The Server Owner permission is entirely separate and does not act like a renamed Kernel-Level permission level.*
 ###### - `Kernel` | Near-Absolute administrative powers, targeted at trusted Administrators.
 ###### - `Root` | Regular administrative powers, targeted at Moderators.
 ###### - `Privileged` | Additional safe commands, targeted at VIPs.
@@ -25,7 +25,7 @@ All commands in this module follow the following authorization table:
 ### `@Kernel+` `/permissions set_user (User: User) (Power: [Power])` — Changes the permission of `(User)` to `(Power)`.
 *__Notice__: Hardware-Level Users or Kosaka cannot be modified, Kernel-Level Users can only be modified by the Server Owner.*
 ### `@Kernel+` `/permissions set_role (Role: Role) (Power: [Power])` — Changes the permission of `(Role)` to `(Power)`.
-*__Notice__: Hardware-Level Users or Kosaka cannot be modified, Kernel-Level Roles can only be modified by the Server Owner.*
+*__Notice__: Kernel-Level Roles can only be modified by the Server Owner.*
 
 
 ### `@Privileged` `/permissions info (User: User)` — Returns the Power Level of a specified `(User)`.

@@ -18,7 +18,7 @@ Here are the default values and description for each JSON Key and values:
 {
 	# General Settings
 	"Kosaka": {
-		"Allow_UnknownContext_Errors": false # [Bool] Should we display "Unknown Context" error messages? Set to True if you wish to help report these types of bugs.
+		"Display_UnknownContext_Errors": false # [Bool] Should we display "Unknown Context" error messages? Set to True if you wish to help report these types of bugs.
 	},
 
 	# Archiver Related Settings
@@ -39,11 +39,11 @@ Here are the default values and description for each JSON Key and values:
 	# Charm → Welcomer Related Settings
 	"Welcomer": {
 		# The Embed displayed when someone joins the Server
-		"Welcome_Title": "\ud83d\udc4b  Welcome, ${User_Display}!",
-		"Welcome_Description": "We hope you enjoy your stay in ${Guild_Name}!",
+		"Welcome_Title": "\ud83d\udc4b  Welcome, ${User_Display}!", # [String] Max-Length: 256 Characters
+		"Welcome_Description": "We hope you enjoy your stay in ${Guild_Name}!", # [String] Max-Length: 4096 Characters
 		# The Embed displayed when someone leaves the Server
-		"Departure_Title": "\ud83e\udd40  ${User_Display} left the server.",
-		"Departure_Description": "They stayed in the server for a grand total of ${Time_Present}."
+		"Departure_Title": "\ud83e\udd40  ${User_Display} left the server.",  # [String] Max-Length: 256 Characters
+		"Departure_Description": "They stayed in the server for a grand total of ${Time_Present}." # [String] Max-Length: 4096 Characters
 
 		# For more information (notably about Placeholders), read more about the Welcomer Module at `https://github.com/Ascellayn/Kosaka_Issues/wiki/Charm#welcomer`.
 	}
@@ -76,7 +76,7 @@ Here are the default values and description for each JSON Key and values:
 
 	# Changelog Related Settings
 	"Changelog": {
-		"Allow_DM_Announcements": true # [Bool] Should we let Kosaka DM you (if you are the Server Owner of which Kosaka is in) when an update occurs?
+		"Allow_DM_Announcements": false # [Bool] Should we let Kosaka DM you (if you are the Server Owner of which Kosaka is in) when an update occurs?
 	}
 }
 ```
