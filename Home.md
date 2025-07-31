@@ -19,4 +19,4 @@ Wish to help make Kosaka more visible on Bot websites by voting? Well here's a f
 
 
 ### Other Ressources
-[Kosaka's Embed Guidelines](https://github.com/Ascellayn/Kosaka_Issues/wiki/Embed_Guidelines)
+[Kosaka's Embed Guidelines](https://github.com/Ascellayn/Kosaka_Issues/wiki/Embed_Guideline)
