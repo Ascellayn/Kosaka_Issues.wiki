@@ -29,23 +29,23 @@ This is only public because idk might as well put it on the wiki because why not
 ***Hardware-Only Commands must be SNDL.Color.X.Black instead of Purple, Errors and User Errors may still be Colored.***  
 ***Extremely special commands such as the Archiver must be in White.***  
 
-- Kosaka Error: SNDL.Color.Abyss.Red
-- Prohibited Error: SNDL.Color.Night.Red
+- Kosaka Error: `SNDL.Color.Abyss.Red`
+- Prohibited Error: `SNDL.Color.Night.Red`
 
 
-- User Error: SNDL.Color.Moon.Orange
+- User Error: `SNDL.Color.Moon.Orange`
 
-- User Error but in reality not their fault: SNDL.Color.Moon.Yellow
+- User Error but in reality not their fault: `SNDL.Color.Moon.Yellow`
 
-- Automatic User Action: SNDL.Color.Abyss.Cyan
-- User-Initiated Automatic User Action: SNDL.Color.Night.Cyan
-- Manual User Action: SNDL.Color.Moon.Cyan
+- Automatic User Action: `SNDL.Color.Abyss.Cyan`
+- User-Initiated Automatic User Action: `SNDL.Color.Night.Cyan`
+- Manual User Action: `SNDL.Color.Moon.Cyan`
 
-- Automatic Administrative Action: SNDL.Color.Abyss.Purple
-- User-Initiated Automatic Administrative Action: SNDL.Color.Night.Purple
-- Manual Administrative Action: SNDL.Color.Moon.Purple
+- Automatic Administrative Action: `SNDL.Color.Abyss.Purple`
+- User-Initiated Automatic Administrative Action: `SNDL.Color.Night.Purple`
+- Manual Administrative Action: `SNDL.Color.Moon.Purple`
 
 
-- Kosaka Broadcast: SNDL.Color.Sky.Pink
-- Kosaka Changelog: SNDL.Color.Day.Pink
-- Kosaka "Fluff": SNDL.Color.Sun.Pink
+- Kosaka Broadcast: `SNDL.Color.Sky.Pink`
+- Kosaka Changelog: `SNDL.Color.Day.Pink`
+- Kosaka "Fluff": `SNDL.Color.Sun.Pink`

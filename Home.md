@@ -16,3 +16,7 @@ Wish to help make Kosaka more visible on Bot websites by voting? Well here's a f
 - [Discordbots.gg](https://discordbots.gg/) *Currently in Review, not currently available*
 
 ###### Notice: Voting does not at this time currently do anything beneficial for you.
+
+
+### Other Ressources
+[Kosaka's Embed Guidelines](https://github.com/Ascellayn/Kosaka_Issues/wiki/Embed_Guidelines)
