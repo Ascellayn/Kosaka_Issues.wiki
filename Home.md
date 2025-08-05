@@ -1,4 +1,6 @@
 # Welcome to Kosaka's Wiki Page!
+**Casual Reminder:** Much like my projects in the past such as Flashcord, Kosaka is not for the faint of heart. It is naturally a very powerful yet unfortunately quite user unfriendly bot to configure. If you need to get your hands dirty by, notably editing either your server's or your user's Kosaka Configuration, expect to run into some troubles if you aren't familiar with text-based configuration.
+
 NOTE: The Wiki is unfinished. The barebones informations should be there but things are of course subject to change.
 
 <br>
